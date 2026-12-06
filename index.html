@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Latihan Soal Pendidikan Pancasila Kelas V</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F3FF;--card:#fff;--soft:#EFEBFF;--ink:#1F1B4D;--mut:#6B6A8E;--pri:#5A4BE0;--prid:#3E32B3;--onpri:#fff;--line:#E3E0F7;--hl:#FFE27A;--ok:#12A15E;--okbg:#DDF6E8;--bad:#E5384B;--badbg:#FFE3E6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15122E;--card:#211D45;--soft:#2B2658;--ink:#F1EEFF;--mut:#A9A6D0;--pri:#8F82FF;--prid:#6355E0;--onpri:#12102B;--line:#36316A;--hl:#6B5A12;--ok:#4BD68F;--okbg:#123D2A;--bad:#FF7D8C;--badbg:#4A1B25}}
+:root[data-theme="dark"]{--bg:#15122E;--card:#211D45;--soft:#2B2658;--ink:#F1EEFF;--mut:#A9A6D0;--pri:#8F82FF;--prid:#6355E0;--onpri:#12102B;--line:#36316A;--hl:#6B5A12;--ok:#4BD68F;--okbg:#123D2A;--bad:#FF7D8C;--badbg:#4A1B25}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif}
+#app{max-width:520px;margin:0 auto;padding:14px 14px 40px}
+h1,h2,.num{font-family:"Baloo 2",Nunito,system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:32px}h2{font-size:22px}
+.hero{background:linear-gradient(135deg,#5A4BE0,#9A5CF0);color:#fff;border-radius:26px;padding:26px 20px 22px;position:relative;overflow:hidden;margin-bottom:14px}
+.hero:after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:radial-gradient(#FFC83D,#FF7A1A 70%);opacity:.9}
+.hero p{margin:10px 0 0;position:relative;z-index:1;max-width:88%}
+.hero h1{position:relative;z-index:1;max-width:80%}
+.step{display:flex;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 14px;margin:10px 0}
+.step i{font-style:normal;font-size:28px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:18px;box-shadow:0 5px 0 var(--line)}
+.ch{display:flex;align-items:center;gap:12px;background:var(--soft);margin:-18px -18px 14px;padding:14px 18px;border-radius:22px 22px 0 0}
+.ch span{font-size:34px}
+.card ul{padding-left:20px;margin:6px 0}
+.card li{margin:7px 0}
+.hf{background:var(--hl);padding:0 5px;border-radius:6px;font-weight:800}
+.box{background:var(--soft);padding:10px 12px;border-radius:14px;margin:12px 0 4px;font-size:16px}
+.btn{display:block;width:100%;border:0;border-radius:16px;padding:15px;font:800 19px "Baloo 2",Nunito,sans-serif;background:var(--pri);color:var(--onpri);margin-top:18px;cursor:pointer;box-shadow:0 5px 0 var(--prid);transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--prid)}
+.btn.ghost{background:transparent;color:var(--mut);box-shadow:none;border:2px solid var(--line);margin-top:12px;font-size:16px;padding:10px}
+.btn:focus-visible,.opt:focus-visible{outline:3px solid #FF7A1A;outline-offset:2px}
+.top{display:flex;justify-content:space-between;font-weight:800;color:var(--mut);font-size:14px}
+.bar{height:12px;background:var(--line);border-radius:12px;overflow:hidden;margin:7px 0 14px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#FFC83D,#FF7A1A);border-radius:12px;transition:width .35s}
+.chip{display:inline-block;font-size:13px;font-weight:800;background:var(--soft);color:var(--pri);border-radius:20px;padding:3px 12px;margin-bottom:10px}
+.q{font-size:19px;font-weight:800;line-height:1.45;margin:0 0 12px}
+.opt{display:flex;gap:11px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:16px;padding:12px;margin:10px 0;font:700 17px/1.4 Nunito,system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 0 var(--line)}
+.opt b{flex:0 0 30px;height:30px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:15px;color:var(--pri)}
+.opt.ok{border-color:var(--ok);background:var(--okbg);box-shadow:0 4px 0 var(--ok)}
+.opt.no{border-color:var(--bad);background:var(--badbg);box-shadow:0 4px 0 var(--bad);animation:shk .35s}
+.ex{margin-top:14px;padding:12px 14px;border-radius:16px;font-size:16px;border-left:6px solid}
+.ex.g{background:var(--okbg);border-color:var(--ok)}.ex.r{background:var(--badbg);border-color:var(--bad)}
+.hud{display:flex;align-items:flex-end;gap:12px;background:var(--card);border:2px solid var(--line);border-radius:22px;padding:8px 14px;height:96px;margin-bottom:10px;position:relative}
+.fw{width:80px;height:80px;display:flex;align-items:flex-end;justify-content:center;position:relative}
+.fl{transform-origin:50% 100%;transition:width .3s,height .3s}
+.fl.on{animation:fk 1.1s ease-in-out infinite}
+.fl.pop{animation:pop .45s}
+.fl.out{animation:out .5s}
+.fl .o{fill:var(--fo)}.fl .c{fill:var(--fc)}
+.f0{--fo:#B8C0CC;--fc:#D9DEE6}.f1{--fo:#FF8A1F;--fc:#FFD23F}.f2{--fo:#FF5A1F;--fc:#FFC83D}.f3{--fo:#E8341C;--fc:#FFE066}.f4{--fo:#2D7BFF;--fc:#BDF3FF}
+.smk{position:absolute;top:0;right:4px;font-size:22px;animation:up 1s forwards}
+.hm{flex:1;padding-bottom:10px;min-width:0}
+.num{font-size:30px}
+.hm small{display:block;color:var(--mut);font-weight:800;font-size:14px;margin-top:2px}
+.sc{text-align:right;padding-bottom:10px;font-weight:800;color:var(--mut);font-size:14px}
+.score{font-size:76px;color:var(--pri);margin:4px 0}
+.rev{padding:10px 0;border-bottom:2px dashed var(--line);font-size:15px}
+.rev:last-child{border:0}
+.rev span{color:var(--ok);font-weight:800}
+@keyframes fk{50%{transform:scale(1.05) rotate(-2.5deg)}}
+@keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
+@keyframes out{0%{transform:scale(1.3) rotate(0)}30%{transform:rotate(-12deg)}60%{transform:rotate(10deg)}100%{transform:scale(1)}}
+@keyframes shk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@keyframes up{to{transform:translateY(-30px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+var C=[
+["📜","Singkatan dan tokoh","<ul><li><span class='hf'>BPUPK</span> = Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan. Ketua: <b>Dr. Radjiman Wedyodiningrat</b>.</li><li><span class='hf'>PPKI</span> = Panitia Persiapan Kemerdekaan Indonesia. Ketua: <b>Ir. Soekarno</b>.</li><li>Tugas BPUPK: bahas <b>dasar negara</b> dan <b>bentuk negara</b>.</li></ul>"],
+["🎤","Tiga usulan dasar negara","<ul><li><span class='hf'>Yamin, 29 Mei</span>: Peri Kebangsaan, Kemanusiaan, Ketuhanan, Kerakyatan, Kesejahteraan Rakyat.</li><li><span class='hf'>Soepomo, 31 Mei</span>: Persatuan, Kekeluargaan, Keseimbangan lahir dan batin, Musyawarah, Keadilan Rakyat.</li><li><span class='hf'>Soekarno, 1 Juni</span>: Kebangsaan, Internasionalisme, Mufakat, Kesejahteraan sosial, Ketuhanan berkebudayaan.</li></ul><div class='box'><b>1 Juni 1945 = Hari Lahir Pancasila</b></div>"],
+["🗓️","Lini masa 1945","<ul><li><b>1 Maret</b>: BPUPK diumumkan.</li><li><b>29 April</b>: BPUPK <span class='hf'>diresmikan</span>.</li><li><b>29 Mei–1 Juni</b>: Sidang BPUPK I. Usulan Yamin (29 Mei), Soepomo (31 Mei), Soekarno (1 Juni).</li><li><b>22 Juni</b>: Panitia Sembilan, hasilnya <span class='hf'>Piagam Jakarta</span>.</li><li><b>10–17 Juli</b>: Sidang BPUPK II.</li><li><b>6 Agustus</b>: bom atom di Hiroshima.</li><li><b>7 Agustus</b>: PPKI dibentuk.</li><li><b>9 Agustus</b>: bom atom di Nagasaki.</li><li><b>14 Agustus</b>: Jepang menyerah kepada Sekutu.</li><li><b>17 Agustus</b>: Proklamasi.</li><li><b>18 Agustus</b>: <span class='hf'>Pancasila disahkan</span>.</li></ul><div class='box'>Sila 1 Piagam Jakarta berbunyi “…dengan kewajiban menjalankan syariat Islam bagi pemeluknya”. Diubah karena Indonesia bagian <b>Timur keberatan</b>, demi <b>persatuan</b>.</div>"],
+["🦅","Garuda dan lambang sila","<ul><li>Bulu: <span class='hf'>17 + 8 + 19 + 45</span> = 17 Agustus 1945.</li><li>Semboyan <b>Bhinneka Tunggal Ika</b> = berbeda-beda tetapi tetap satu jua.</li></ul><div class='box'><b>1</b> Bintang<br><b>2</b> Rantai<br><b>3</b> Pohon beringin<br><b>4</b> Kepala banteng<br><b>5</b> Padi dan kapas</div>"],
+["🌟","Nilai keteladanan","<ul><li><b>Beriman dan bertakwa</b>: berdoa sebelum belajar</li><li><b>Berakhlak mulia</b>: mencium tangan orang tua</li><li><b>Nasionalisme</b>: upacara bendera</li><li><b>Gotong royong</b>: kerja bakti</li><li><b>Musyawarah mufakat</b>: memilih ketua kelas</li><li><b>Patriotisme</b>: kepentingan bersama di atas pribadi</li></ul><div class='box'>Pepatah: <span class='hf'>“bisa karena terbiasa”</span></div>"],
+["⚖️","Norma, hak, dan kewajiban","<ul><li><span class='hf'>Agama</span>: dari kitab suci.</li><li><span class='hf'>Kesusilaan</span>: dari hati nurani.</li><li><span class='hf'>Kesopanan</span>: dari kebiasaan masyarakat.</li><li><span class='hf'>Hukum</span>: dari peraturan perundang-undangan, sanksi tegas.</li></ul><div class='box'><b>Hak</b> = kewenangan mendapatkan atau melakukan sesuatu.<br><b>Kewajiban</b> = yang harus dilaksanakan.<br>Keduanya selalu saling berkaitan.</div>"]
+];
+var Q=[
+["Pancasila berasal dari kata panca dan sila. Arti yang tepat adalah…","lima dasar","lima hak","lima tokoh","lima aturan"],
+["Badan bentukan Jepang yang diketuai Dr. Radjiman Wedyodiningrat untuk menyiapkan kemerdekaan Indonesia adalah…","BPUPK","PPKI","Panitia Sembilan","Sekutu"],
+["Dua hal utama yang dibahas dalam sidang BPUPK adalah…","dasar negara dan bentuk negara","bendera negara dan lagu kebangsaan","wilayah negara dan mata uang","hari libur dan seragam sekolah"],
+["Peringatan Hari Lahir Pancasila pada 1 Juni didasarkan pada peristiwa…","pidato Soekarno tentang lima prinsip dasar negara","pengesahan Pancasila sebagai dasar negara","pembacaan teks proklamasi kemerdekaan","pembentukan Panitia Sembilan"],
+["Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, dan Kesejahteraan Rakyat adalah usulan dasar negara dari…","Mohammad Yamin","Soepomo","Soekarno","Radjiman Wedyodiningrat"],
+["Tokoh yang mengusulkan dasar negara berupa persatuan, kekeluargaan, keseimbangan lahir dan batin, musyawarah, dan keadilan rakyat pada 31 Mei 1945 adalah…","Soepomo","Mohammad Yamin","Soekarno","Mohammad Hatta"],
+["Urutan tokoh yang menyampaikan usulan dasar negara pada sidang BPUPK I adalah…","Mohammad Yamin, Soepomo, Soekarno","Soepomo, Mohammad Yamin, Soekarno","Soekarno, Soepomo, Mohammad Yamin","Mohammad Yamin, Soekarno, Soepomo"],
+["Rumusan dasar negara hasil kerja Panitia Sembilan pada 22 Juni 1945 dikenal dengan nama…","Piagam Jakarta","Teks Proklamasi","Pidato 1 Juni","Sumpah Pemuda"],
+["Panitia Sembilan dibentuk karena sidang pertama BPUPK…","belum menghasilkan kesepakatan tentang rumusan dasar negara","sudah menghasilkan rumusan yang disetujui semua pihak","dibubarkan oleh Sekutu","hanya membahas bentuk negara"],
+["Pada 7 Agustus 1945, BPUPK digantikan oleh PPKI yang diketuai oleh…","Ir. Soekarno","Mohammad Yamin","Soepomo","Dr. Radjiman Wedyodiningrat"],
+["Jepang menyerah kepada Sekutu pada 14 Agustus 1945 setelah bom atom dijatuhkan di…","Hiroshima dan Nagasaki","Tokyo dan Osaka","Jakarta dan Surabaya","Kyoto dan Okinawa"],
+["Peristiwa yang terjadi paling akhir pada tahun 1945 adalah…","Pancasila disahkan sebagai Dasar Negara","Proklamasi Kemerdekaan Indonesia","PPKI dibentuk","Piagam Jakarta dihasilkan"],
+["Kalimat pada sila pertama Piagam Jakarta diubah pada 18 Agustus 1945 karena…","masyarakat Indonesia bagian Timur keberatan, dan para tokoh ingin menjaga persatuan","Jepang melarang kalimat tersebut","Soekarno tidak setuju dengan rumusan itu","kalimatnya dianggap terlalu pendek"],
+["Sila pertama dalam Piagam Jakarta berbunyi…","Ketuhanan, dengan kewajiban menjalankan syariat Islam bagi pemeluknya","Ketuhanan Yang Maha Esa","Ketuhanan yang berkebudayaan","Peri Ketuhanan"],
+["Jumlah bulu Garuda Pancasila (17, 8, 19, 45) melambangkan tanggal…","17 Agustus 1945","1 Juni 1945","18 Agustus 1945","29 April 1945"],
+["Arti semboyan Bhinneka Tunggal Ika yang tepat adalah…","berbeda-beda tetapi tetap satu jua","bersatu kita teguh bercerai kita runtuh","satu nusa satu bangsa","gotong royong membangun negeri"],
+["Pohon beringin pada Garuda Pancasila melambangkan tempat berteduh bersama. Lambang ini mewakili sila…","Persatuan Indonesia","Ketuhanan Yang Maha Esa","Kemanusiaan yang Adil dan Beradab","Keadilan Sosial bagi Seluruh Rakyat Indonesia"],
+["Lambang rantai menggambarkan manusia yang saling berkaitan dan membutuhkan. Rantai merupakan lambang sila…","Kemanusiaan yang Adil dan Beradab","Persatuan Indonesia","Ketuhanan Yang Maha Esa","Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan"],
+["Lambang padi dan kapas bermakna…","kebutuhan pokok manusia dan negara yang adil, sejahtera, makmur","kekuatan rakyat dan pemimpin yang bijaksana","cahaya ketuhanan bagi bangsa beriman","tempat berteduh bersama seluruh rakyat"],
+["Kelas V memilih ketua kelas dengan berdiskusi lalu pemungutan suara. Kegiatan ini sesuai dengan sila…","ke-4, berlambang kepala banteng","ke-3, berlambang pohon beringin","ke-2, berlambang rantai","ke-5, berlambang padi dan kapas"],
+["Dina berdoa sebelum makan dan menghormati temannya yang sedang beribadah. Sikap Dina sesuai dengan sila…","ke-1, berlambang bintang","ke-2, berlambang rantai","ke-3, berlambang pohon beringin","ke-5, berlambang padi dan kapas"],
+["Rani membagi bekalnya secara adil kepada teman-temannya dan ikut menjaga kebersihan lingkungan. Rani mengamalkan sila…","Keadilan Sosial bagi Seluruh Rakyat Indonesia","Persatuan Indonesia","Kemanusiaan yang Adil dan Beradab","Ketuhanan Yang Maha Esa"],
+["Contoh perilaku nasionalisme di sekolah adalah…","mengikuti upacara bendera dengan khidmat","berdoa sebelum belajar","mencium tangan guru","kerja bakti membersihkan kelas"],
+["Saat memilih permainan, Beni lebih suka sepak bola, tetapi sebagian besar teman memilih kasti. Beni mau mengalah demi kepentingan bersama. Sikap Beni mencerminkan…","patriotisme","beriman dan bertakwa","berakhlak mulia","nasionalisme"],
+["Pancasila dirumuskan melalui semangat para pendiri bangsa untuk bekerja sama demi kepentingan orang banyak. Semangat ini disebut…","gotong royong","persaingan","kemandirian","kebebasan"],
+["Mencium tangan orang tua dan bersikap sopan kepada guru merupakan contoh nilai…","berakhlak mulia","nasionalisme","patriotisme","musyawarah mufakat"],
+["Pepatah yang menggambarkan bahwa perilaku baik yang dilakukan terus-menerus akan menjadi kebiasaan adalah…","bisa karena terbiasa","air beriak tanda tak dalam","tak ada gading yang tak retak","sekali merengkuh dayung dua tiga pulau terlampaui"],
+["Rafi ingin membiasakan membaca buku, tetapi merasa sulit. Langkah yang paling tepat adalah…","mulai membaca satu halaman atau satu paragraf, tetapi dilakukan setiap hari","langsung membaca tiga jam setiap hari","menunggu sampai punya banyak waktu luang","membaca banyak halaman sekali dalam seminggu"],
+["Kebiasaan atau aturan yang menjadi pedoman berperilaku dalam kehidupan sehari-hari disebut…","norma","hak","musyawarah","kewajiban"],
+["Aturan yang bersumber dari kitab suci dan berisi perintah, larangan, dan anjuran Tuhan Yang Maha Esa disebut norma…","agama","kesusilaan","kesopanan","hukum"],
+["Menjenguk teman yang sedang sakit karena dorongan hati nurani merupakan contoh norma…","kesusilaan","agama","hukum","kesopanan"],
+["Mengucapkan “permisi” ketika melewati orang lain bersumber dari kebiasaan dan tata cara hidup masyarakat. Perilaku ini termasuk norma…","kesopanan","kesusilaan","agama","hukum"],
+["Norma yang mengikat seluruh warga negara, bersumber dari peraturan perundang-undangan, dan memiliki sanksi tegas adalah norma…","hukum","agama","kesusilaan","kesopanan"],
+["Pasangan norma dan contoh yang tepat adalah…","norma hukum: menyeberang melalui zebra cross","norma kesopanan: melaksanakan ibadah","norma agama: menyapa guru saat bertemu","norma kesusilaan: mematuhi peraturan sekolah"],
+["Andi berhak mendapatkan kasih sayang dari orang tua. Kewajiban Andi yang sesuai dengan hak tersebut adalah…","menyayangi dan menghormati orang tua","meminta hadiah dari orang tua","menunggu disuruh baru membantu","tidak perlu melakukan apa-apa"],
+["Pernyataan yang tepat tentang hak dan kewajiban adalah…","keduanya selalu saling berkaitan","hak harus dituntut dulu, kewajiban boleh ditunda","keduanya tidak memiliki hubungan","kewajiban hanya dimiliki orang dewasa"],
+["Setiap orang berhak beribadah sesuai agamanya. Kewajiban yang menyertai hak tersebut adalah…","menghormati teman yang berbeda agama saat beribadah","memaksa teman mengikuti ibadahnya","melarang teman beribadah di sekolah","tidak peduli pada ibadah orang lain"],
+["Semut dapat bekerja sama dan berbaris rapi karena naluri. Manusia seharusnya lebih mampu bekerja sama karena memiliki…","akal","tubuh yang lebih besar","naluri bertahan hidup saja","jumlah yang lebih banyak"],
+["Ayah memimpin pembahasan pembagian tugas bersih-bersih rumah, dan seluruh anggota keluarga sepakat berbagi tugas. Kegiatan ini merupakan contoh…","musyawarah di lingkungan keluarga","norma hukum di rumah","pemungutan suara di kelas","pelanggaran hak anak"],
+["Dalam pemilihan ketua kelas, Kadir mendapat 11 suara, Ona 9 suara, dan Yamid 8 suara. Sikap yang tepat bagi Ona dan Yamid setelah Kadir terpilih adalah…","siap bekerja sama dengan ketua kelas terpilih","menolak hasil pemilihan","meminta pemilihan diulang sampai menang","tidak mau mengikuti kegiatan kelas"]
+];
+var E=["Panca = lima, sila = asas/dasar. Jadi Pancasila berarti lima dasar negara.", "BPUPK dibentuk Jepang dan diketuai Dr. Radjiman Wedyodiningrat. PPKI baru dibentuk 7 Agustus 1945.", "Tugas BPUPK adalah membahas dasar negara dan bentuk negara.", "Pada 1 Juni 1945 Soekarno berpidato tentang lima prinsip dasar negara. Pengesahan Pancasila terjadi 18 Agustus 1945.", "Lima usulan itu disampaikan Mohammad Yamin pada 29 Mei 1945.", "Soepomo menyampaikan usulannya pada 31 Mei 1945.", "Yamin pada 29 Mei, Soepomo pada 31 Mei, lalu Soekarno pada 1 Juni 1945.", "Panitia Sembilan dibentuk 22 Juni 1945 dan menghasilkan Piagam Jakarta.", "Sidang pertama selesai tanpa kesepakatan, sehingga dibentuk Panitia Sembilan untuk menyelesaikan rumusan dasar negara.", "PPKI dibentuk 7 Agustus 1945 menggantikan BPUPK, diketuai Ir. Soekarno.", "Bom atom dijatuhkan di Hiroshima (6 Agustus) dan Nagasaki (9 Agustus). Jepang menyerah pada 14 Agustus 1945.", "PPKI dibentuk 7 Agustus, Proklamasi 17 Agustus, dan Pancasila disahkan 18 Agustus 1945 (paling akhir).", "Masyarakat Indonesia bagian Timur keberatan dengan kalimat sila pertama. Demi menjaga persatuan, para tokoh bermusyawarah dan menyepakati perubahan.", "Sila pertama Piagam Jakarta memuat kewajiban menjalankan syariat Islam bagi pemeluknya. Rumusan Ketuhanan Yang Maha Esa adalah bunyi setelah disahkan.", "17 + 8 + 19 + 45 = 17 Agustus 1945, hari Proklamasi Kemerdekaan.", "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu jua.", "Pohon beringin adalah lambang sila ketiga, Persatuan Indonesia: tempat berteduh bersama.", "Rantai adalah lambang sila kedua: manusia saling berkaitan dan membutuhkan.", "Padi dan kapas (sila kelima) melambangkan kebutuhan pokok manusia dan negara yang adil, sejahtera, dan makmur.", "Musyawarah untuk mufakat adalah nilai sila keempat, yang berlambang kepala banteng.", "Berdoa dan menghormati teman yang beribadah adalah pengamalan sila pertama, berlambang bintang.", "Membagi bekal secara adil dan menjaga kebersihan lingkungan adalah contoh pengamalan sila kelima.", "Nasionalisme adalah cinta bangsa dan negara, misalnya upacara bendera. Berdoa itu beriman, mencium tangan itu berakhlak mulia, kerja bakti itu gotong royong.", "Mendahulukan kepentingan bersama di atas kepentingan pribadi (mau mengalah) adalah patriotisme.", "Pancasila dirumuskan dengan semangat gotong royong para pendiri bangsa.", "Menghormati orang yang lebih tua dan sopan kepada guru adalah akhlak mulia.", "Pepatah “bisa karena terbiasa” berarti perilaku baik yang diulang terus akan menjadi kebiasaan.", "Cara membentuk kebiasaan: mulai dari yang ringan dan tidak membebani, tetapi konsisten setiap hari.", "Norma adalah kebiasaan atau aturan yang menjadi pedoman berperilaku sehari-hari.", "Norma agama bersumber dari kitab suci: berisi perintah, larangan, dan anjuran Tuhan.", "Norma kesusilaan bersumber dari hati nurani manusia, misalnya jujur dan menjenguk teman sakit.", "Norma kesopanan bersumber dari kebiasaan dan tata cara hidup masyarakat, misalnya mengucap “permisi”.", "Norma hukum bersumber dari peraturan perundang-undangan, mengikat semua warga, dan punya sanksi tegas.", "Menyeberang di zebra cross adalah norma hukum. Beribadah itu norma agama, menyapa guru itu kesopanan, dan mematuhi peraturan sekolah itu norma hukum.", "Hak dan kewajiban saling berkaitan: berhak disayang orang tua, maka wajib menyayangi dan menghormati orang tua.", "Hak dan kewajiban selalu saling berkaitan. Di mana ada kewajiban, di situ timbul hak.", "Hak beribadah sesuai agama diiringi kewajiban menghormati perbedaan agama dan teman yang sedang beribadah.", "Semut bekerja sama karena naluri. Manusia memiliki akal, sehingga seharusnya lebih mampu bekerja sama.", "Pembagian tugas yang dibahas bersama sampai semua sepakat adalah musyawarah di lingkungan keluarga.", "Setelah keputusan diambil bersama (suara terbanyak), semua siap bekerja sama dengan ketua kelas terpilih."];
+var app=document.getElementById("app"),ci=0,qi=0,sc=0,wr=[],items=[],done=false,st=0,bs=0;
+var FP="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 2-2 2-6 1-9z",CP="M12 22a3.5 3.5 0 0 1-3.5-3.5c0-2 1.8-3 2-5 1.5 1 3 2.5 3 5A3.5 3.5 0 0 1 12 22z";
+function toTop(){window.scrollTo(0,0)}
+function bar(p){return "<div class='bar'><i style='width:"+p+"%'></i></div>"}
+function fl(a,n){var l=n>=10?4:n>=5?3:n>=3?2:n>=1?1:0,z=36+Math.min(n,15)*3;return "<div class='fw'><svg class='fl f"+l+(l&&!a?" on":"")+" "+a+"' width='"+z+"' height='"+z+"' viewBox='0 0 24 24'><path class='o' d='"+FP+"'/><path class='c' d='"+CP+"'/></svg>"+(a=="out"?"<span class='smk'>💨</span>":"")+"</div>"}
+function hud(a){var n=st,m=n>=10?"Api biru, luar biasa!":n>=5?"Membara!":n>=3?"Panas, terus!":n>=1?"Mulai menyala!":"Api padam. Ayo nyalakan lagi!";return fl(a,n)+"<div class='hm'><div class='num'>"+n+" beruntun</div><small>"+m+"</small></div><div class='sc'>Soal "+(qi+1)+"/"+items.length+"<br>Benar "+sc+"</div>"}
+function intro(){app.innerHTML="<div class='hero'><h1>Pendidikan Pancasila Kelas V</h1><p>Latihan asesmen sumatif akhir semester, Bab 1 dan Bab 2.</p><p><b>Disusun oleh: Angger Pangestu</b></p></div><div class='step'><i>📚</i><div><b>"+C.length+" kartu hafalan</b><br>Baca, lalu tekan Paham.</div></div><div class='step'><i>✍️</i><div><b>40 soal pilihan ganda</b><br>Lengkap dengan pembahasan.</div></div><div class='step'><i>🔥</i><div><b>Jaga apimu</b><br>Jawab benar beruntun, apimu makin besar. Salah sekali, api padam.</div></div><button class='btn' onclick='ci=0;card()'>Mulai belajar</button>"}
+function card(){var c=C[ci],last=ci==C.length-1;toTop();app.innerHTML="<div class='top'><span>Kartu "+(ci+1)+" dari "+C.length+"</span><span>Hafalkan!</span></div>"+bar((ci+1)/C.length*100)+"<div class='card'><div class='ch'><span>"+c[0]+"</span><h2>"+c[1]+"</h2></div>"+c[2]+"</div><button class='btn' onclick='"+(last?"startQuiz()":"ci++;card()")+"'>"+(last?"Paham, mulai soal 🔥":"Paham ✓")+"</button>"+(ci?"<button class='btn ghost' onclick='ci--;card()'>Kembali</button>":"")}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function startQuiz(){items=Q.map(function(a){var o=shuf(a.slice(1));return{q:a[0],o:o,c:o.indexOf(a[1]),a:a[1],n:Q.indexOf(a)}});qi=0;sc=0;wr=[];st=0;bs=0;quiz()}
+function tag(i){return i<14?"Bab 1: Sejarah Pancasila":i<28?"Bab 1: Lambang, nilai, teladan":"Bab 2: Norma"}
+function quiz(){var it=items[qi],L="ABCD";done=false;toTop();app.innerHTML="<div class='hud' id='hud'>"+hud("")+"</div>"+bar(qi/items.length*100)+"<div class='card'><span class='chip'>"+tag(qi)+"</span><p class='q'>"+it.q+"</p><div>"+it.o.map(function(o,i){return "<button class='opt' onclick='pick("+i+")'><b>"+L[i]+"</b><span>"+o+"</span></button>"}).join("")+"</div></div><div id='nx'></div>"}
+function pick(i){if(done)return;done=true;var it=items[qi],b=document.querySelectorAll(".opt"),ok=i==it.c;b[it.c].classList.add("ok");if(ok){sc++;st++;if(st>bs)bs=st}else{b[i].classList.add("no");wr.push(qi);st=0}document.getElementById("hud").innerHTML=hud(ok?"pop":"out");var n=document.getElementById("nx");n.innerHTML="<div class='ex "+(ok?"g":"r")+"'><b>"+(ok?"Benar!":"Belum tepat.")+"</b> "+E[it.n]+"</div><button class='btn' onclick='nxt()'>"+(qi==items.length-1?"Lihat hasil":"Soal berikutnya")+"</button>";n.scrollIntoView({behavior:"smooth",block:"nearest"})}
+function nxt(){qi++;qi<items.length?quiz():result()}
+function result(){var n=Math.round(sc/items.length*100);toTop();app.innerHTML="<div class='card' style='text-align:center'><div style='font-size:48px'>"+(n>=80?"🏆":n>=60?"👍":"💪")+"</div><div class='num score'>"+n+"</div><p>"+sc+" dari "+items.length+" soal benar</p><div class='hud' style='justify-content:center;height:auto;padding:10px'>"+fl("",bs)+"<div class='hm' style='flex:none'><div class='num'>"+bs+"</div><small>streak terbaik</small></div></div><p>"+(n>=80?"Hebat! Kamu sudah siap.":n>=60?"Bagus! Pelajari lagi bagian yang salah.":"Ayo baca kartu sekali lagi, lalu coba lagi.")+"</p></div>"+(wr.length?"<div class='card' style='margin-top:16px'><h2>Perlu dipelajari lagi</h2>"+wr.map(function(i){return "<div class='rev'>"+(i+1)+". "+items[i].q+"<br><span>Jawaban: "+items[i].a+"</span><br>"+E[items[i].n]+"</div>"}).join("")+"</div>":"")+"<button class='btn' onclick='startQuiz()'>Ulangi soal</button><button class='btn ghost' onclick='ci=0;card()'>Baca kartu lagi</button>"}
+intro();
+</script>
+</body>
+</html>
